@@ -1,0 +1,22 @@
+# Data (medical images not committed)
+data/*.npy
+data/*.csv
+
+# Trained models
+models/
+*.keras
+*.h5
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
